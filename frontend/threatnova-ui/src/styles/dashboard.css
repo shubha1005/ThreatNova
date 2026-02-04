@@ -1,0 +1,102 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* App background */
+body {
+  background-color: #0f172a; /* dark blue */
+  color: #e5e7eb;           /* light text */
+}
+
+/* Layout container */
+.dashboard {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Card */
+.card {
+  background-color: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+/* Headings */
+h2, h3 {
+  margin-bottom: 12px;
+  color: #38bdf8; /* SOC blue */
+}
+
+/* Buttons */
+button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+button.danger {
+  background-color: #dc2626;
+}
+
+button.danger:hover {
+  background-color: #b91c1c;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #020617;
+  color: #93c5fd;
+  text-align: left;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #1e293b;
+}
+
+tr:hover {
+  background-color: #020617;
+}
+
+/* File input */
+input[type="file"] {
+  background-color: #020617;
+  color: #e5e7eb;
+  border: 1px solid #1e293b;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.analyze-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+}
+
+.analyze-left {
+  overflow: auto;
+}
+
+.analyze-right {
+  border-left: 1px solid #333;
+  padding-left: 12px;
+}

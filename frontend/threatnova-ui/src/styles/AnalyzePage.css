@@ -1,0 +1,187 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.analyze-layout {
+  display: grid;
+  grid-template-columns: 3fr 1.4fr;
+  gap: 16px;
+  height: calc(100vh - 80px);
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.analyze-left {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #0b1220, #050913);
+  border-radius: 12px;
+  padding: 12px;
+  overflow: hidden;
+}
+
+.analyze-left input {
+  margin-bottom: 12px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #1f2937;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+
+
+.analyze-right {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: linear-gradient(180deg, #0b1220, #020617);
+  border-radius: 12px;
+  padding: 12px;
+  overflow: hidden;
+}
+
+
+
+.protocol-stats {
+  padding: 10px;
+  border-radius: 10px;
+  background: #020617;
+  border: 1px solid #1f2937;
+}
+
+.protocol-stats h4 {
+  color: #38bdf8;
+  margin-bottom: 8px;
+}
+
+.protocol-stats li {
+  font-size: 13px;
+  margin: 4px 0;
+}
+
+.packet-details {
+  flex: 1;
+  overflow-y: auto;
+  background: #020617;
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.layer-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  padding: 3px 0;
+  color: #e5e7eb;
+}
+
+.layer-row span {
+  color: #9ca3af;
+}
+
+/* Container */
+.packet-table-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: linear-gradient(180deg, #0b1220, #020617);
+  border-radius: 12px;
+  border: 1px solid #1f2937;
+  overflow: hidden;
+}
+
+/* Header */
+.packet-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  border-bottom: 1px solid #1f2937;
+}
+
+.packet-table-header h3 {
+  color: #38bdf8;
+  font-size: 15px;
+}
+
+.packet-count {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* Scrollable table area */
+.packet-table-wrapper {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* Table */
+.packet-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.packet-table thead {
+  position: sticky;
+  top: 0;
+  background: #020617;
+  z-index: 2;
+}
+
+.packet-table th {
+  text-align: left;
+  padding: 8px;
+  color: #38bdf8;
+  border-bottom: 1px solid #1f2937;
+}
+
+.packet-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #0f172a;
+  color: #e5e7eb;
+}
+
+/* Hover & selection feel */
+.packet-row {
+  cursor: pointer;
+}
+
+.packet-row:hover {
+  background: rgba(56, 189, 248, 0.12);
+}
+
+/* Empty row */
+.empty-row {
+  text-align: center;
+  padding: 20px;
+  color: #9ca3af;
+}
+
+/* Protocol badges */
+.proto {
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.proto-dns { background: rgba(34,197,94,0.2); color: #22c55e; }
+.proto-tcp { background: rgba(59,130,246,0.2); color: #3b82f6; }
+.proto-udp { background: rgba(168,85,247,0.2); color: #a855f7; }
+.proto-tls { background: rgba(251,191,36,0.2); color: #fbbf24; }
+.proto-quic { background: rgba(239,68,68,0.2); color: #ef4444; }
